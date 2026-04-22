@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Bias Checker Results</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: #f0f2f5; text-align: center; padding: 50px; }
+        .container { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); display: inline-block; min-width: 350px; }
+        h1 { color: #333; margin-bottom: 25px; }
+        .result { margin: 15px 0; padding: 20px; border-radius: 10px; text-align: left; }
+        .skill-box { border-left: 8px solid #4a90e2; background: #eef6ff; }
+        .bias-box { border-left: 8px solid #f5a623; background: #fff9f0; }
+        .btn { display: inline-block; padding: 12px 25px; background: #4a90e2; color: white; text-decoration: none; border-radius: 5px; margin-top: 20px; font-weight: bold; }
+        strong { font-size: 1.1em; color: #444; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Analysis Results</h1>
+        
+        <div class="result skill-box">
+            <strong>Skill Check:</strong>
+            <p>{{ feedback }}</p>
+        </div>
+
+        <div class="result bias-box">
+            <strong>Bias Detection:</strong>
+            <p>{{ score }}</p>
+        </div>
+
+        <a href="/" class="btn">Try Another Resume</a>
+    </div>
+</body>
+</html>
